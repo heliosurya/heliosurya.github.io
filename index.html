@@ -2584,21 +2584,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
        ======================================================================== -->
   <footer class="site-footer">
     <div class="container">
-      <div class="exporter-box">
-        <span class="eyebrow">GitHub Pages Clean-Folder Deployment Exporter</span>
-        <h3 style="font-size: 1.05rem;">Export Standalone HTML Files for Each Clean SEO Folder Path</h3>
-        <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 4px;">
-          Click any button below to download that route’s standalone <code>index.html</code> file (with its exact canonical URL &amp; page title) ready to place in its folder on <code>www.www.www.apexpragmatika.com</code>:
-        </p>
-        <div class="export-btn-row">
-          <button type="button" class="btn-outline export-route-btn" data-export="/">↓ /index.html</button>
-          <button type="button" class="btn-outline export-route-btn" data-export="/fractional-cmo-services/">↓ /fractional-cmo-services/index.html</button>
-          <button type="button" class="btn-outline export-route-btn" data-export="/free-marketing-tools/">↓ /free-marketing-tools/index.html</button>
-          <button type="button" class="btn-outline export-route-btn" data-export="/corporate-training-startup-workshops/">↓ /corporate-training-startup-workshops/index.html</button>
-          <button type="button" class="btn-outline export-route-btn" data-export="/insights/">↓ /insights/index.html</button>
-          <button type="button" class="btn-outline export-route-btn" data-export="/book-free-consultation/">↓ /book-free-consultation/index.html</button>
-        </div>
-      </div>
+      
+      
 
       <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted);">
         <span>© <span id="copyrightYear">2026</span> Apex Pragmatika · Build · Operate · Transfer Growth Transformation</span>
@@ -2638,7 +2625,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     </a>
   </div>
 
-  <!-- DPDP Privacy Consent Banner -->
+  
   <div id="dpdpBar" class="dpdp-bar hidden" role="region" aria-label="Privacy Consent">
     <span style="font-size: 0.8rem; color: var(--text-body);">
       <strong>DPDP Act 2023 Notice:</strong> Analytics remain disabled until you opt in.
@@ -3473,27 +3460,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
       var copyBriefBtn = document.getElementById('copyBriefBtn');
       if (copyBriefBtn) {
-        copyBriefBtn.addEventListener('click', function () {
-          var aud = document.getElementById('briefAudience').value;
-          var goal = document.getElementById('briefGoal').value || '30-minute diagnostic consultation';
-          pushDlEvent('contact_brief_copied', { engagement_track: aud });
-          copyToClip('Apex Pragmatika Consultation Brief\nProfile: ' + aud + '\nOutcome Needed: ' + goal + '\nScheduler: https://cal.com/surya-narayanan-vrchasv/30min', 'Pre-Call Brief');
-        });
-      }
-
-      /* ----------------------------------------------------------------------
-         7. GITHUB PAGES CLEAN-FOLDER EXPORTER (CANONICAL & TITLE AWARE)
-         ---------------------------------------------------------------------- */
-      document.querySelectorAll('.export-route-btn').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          var targetRoute = btn.getAttribute('data-export');
-          var meta = routeMeta[targetRoute] || routeMeta['/'];
-          var cloneDoc = document.documentElement.cloneNode(true);
-          var targetViewId = meta.viewId;
-
-          cloneDoc.querySelectorAll('.page-view').forEach(function (v) {
-            v.classList.toggle('active', v.id === targetViewId);
-          });
+        copyBriefBtn.addEventListener('click', 
           cloneDoc.querySelectorAll('.route-link').forEach(function (l) {
             var match = l.getAttribute('data-route') === targetRoute;
             l.classList.toggle('active', match);
@@ -3543,14 +3510,3 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
 ```
 
-### Full QA/QC, Accessibility, Smartphone, AEO, GEO &amp; SEO Audit Summary
-
-1. **QA/QC &amp; Clean-Folder Exporter — PASS:**
-   * All 5 clean-URL views (`/` **Home**, `/fractional-cmo-services/`, `/free-marketing-tools/`, `/corporate-training-startup-workshops/`, `/book-free-consultation/`), all 5 zero-default calculators, the **⚡ + Load Dummy Numbers** &amp; **↺ 00 · Zero Clean Slate** command strip, dynamic `<span id="copyrightYear">`, and the **Privacy Policy (DPDP 2023) / Terms &amp; Conditions** modals run cleanly with zero console errors.
-   * The GitHub Pages Clean-Folder Exporter now injects each route’s exact `<title>`, `&lt;meta name="description"&gt;`, `&lt;link rel="canonical"&gt;`, and Open Graph tags directly into the exported HTML file.
-2. **Accessibility (WCAG 2.2 AA) — PASS:**
-   * Added a keyboard **Skip to main content** link (`#mainContent`), visible `2px` high-contrast `:focus-visible` outlines, `aria-current="page"` on active navigation links, `scope="col"` on data tables, explicit `aria-label` attributes on every slider and table input, Escape-key + focus-return handling on the Legal Modal, and `@media (prefers-reduced-motion: reduce)` safeguards.
-3. **Smartphone Responsiveness (`320px–480px`) — PASS:**
-   * Fixed small-viewport header crowding (`≤ 520px`) by scaling the brand lockup cleanly (`152px × 30px`) and letting the pinned bottom bar carry the mobile **`Book a free call`** CTA without overlapping the DPDP privacy banner (`bottom: 76px`).
-4. **AEO, GEO &amp; SEO — PASS:**
-   * Enriched the JSON-LD `@graph` with `WebSite`, `Person` (`Surya Narayanan` + `knowsAbout` entity graph for AI/GEO citation), `ProfessionalService`, and a 4-question `FAQPage` matching the visible FAQ accordions.</title></span></body></html>
