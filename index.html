@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-553T8B5G"></script><!-- FIREBASE CONFIG & AUTH TOKEN REMOVED - no external services --><script data-bard-client-injected="true">
+<html lang="en"><head><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-553T8B5G"></script><!-- FIREBASE CONFIG & AUTH TOKEN NEUTRALIZED - no external services --><script data-bard-client-injected="true">
   document.addEventListener('input', (event) => {
     if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
       const clonedDoc = document.cloneNode(true);
@@ -11,10 +11,8 @@
       }, '*');
     }
   });
-</script>
-<script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
-</script>
-<script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
 function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
 r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
 
@@ -73,8 +71,7 @@ marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.t
 function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
 function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
 document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
-})();</script>
-<script data-bard-client-injected="true">(function() {
+})();</script><script data-bard-client-injected="true">(function() {
   // Ensure this script is executed only once
   if (window.firebaseAuthBridgeScriptLoaded) {
     return;
@@ -121,8 +118,7 @@ document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",i
     }
     return promise;
   };
-})();</script>
-<script data-bard-client-injected="true">
+})();</script><script data-bard-client-injected="true">
 let realOriginalGetUserMedia = null;
 if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
   realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
@@ -271,8 +267,7 @@ G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;O
 (g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
 (function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
 url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
-</script>
-<script data-bard-client-injected="true">((function(modelInformation) {
+</script><script data-bard-client-injected="true">((function(modelInformation) {
   const originalFetch = window.fetch;
   // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
   let googleLlmBaseApiUrls = [
@@ -470,8 +465,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     }
   });
 
-}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script>
-<script data-bard-client-injected="true">(function() {
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
   const OVERLAY_SELECTOR =
     'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
 
@@ -563,8 +557,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       }
     });
   });
-})();</script>
-<script data-bard-client-injected="true">(function() {
+})();</script><script data-bard-client-injected="true">(function() {
   function normalizeSlug(str) {
     try {
       return str
@@ -684,10 +677,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       window.open(anchor.href, '_blank', 'noopener,noreferrer');
     }
   }, {capture: true});
-})();</script>
-<script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
-</script>
-<script data-bard-client-injected="true">(function() {
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
   const originalConsoleLog = console.log;
   const originalConsoleError = console.error;
 
@@ -818,7 +809,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
   <title id="metaTitle">Apex Pragmatika — Fractional CMO (Build · Operate · Transfer) &amp; Growth Transformation</title>
   <meta name="description" id="metaDescription" content="Business transformation and Fractional CMO practice operating on a Build · Operate · Transfer (BOT) model for entrepreneurs and SMEs—plus Marketing, GTM, and Commercial Growth workshops.">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
-  <link rel="canonical" id="metaCanonical" href="https://www.apexpragmatika.com/">
+  <link rel="canonical" id="metaCanonical" href="https://www.www.www.apexpragmatika.com/">
   <meta name="theme-color" content="#121216" id="metaThemeColor">
 
   <!-- Open Graph & Twitter Cards (GEO / Social Entity Signals) -->
@@ -826,7 +817,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
   <meta property="og:site_name" content="Apex Pragmatika">
   <meta property="og:title" id="ogTitle" content="Apex Pragmatika — Fractional CMO (Build · Operate · Transfer) &amp; Growth Transformation">
   <meta property="og:description" id="ogDescription" content="Business transformation and Fractional CMO practice operating on a Build · Operate · Transfer (BOT) model for entrepreneurs and SMEs—plus Marketing, GTM, and Commercial Growth workshops.">
-  <meta property="og:url" id="ogUrl" content="https://www.apexpragmatika.com/">
+  <meta property="og:url" id="ogUrl" content="https://www.www.www.apexpragmatika.com/">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Apex Pragmatika — Build · Operate · Transfer Growth Transformation">
 
@@ -845,17 +836,17 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     "@graph": [
       {
         "@type": "WebSite",
-        "@id": "https://www.apexpragmatika.com/#website",
-        "url": "https://www.apexpragmatika.com/",
+        "@id": "https://www.www.www.apexpragmatika.com/#website",
+        "url": "https://www.www.www.apexpragmatika.com/",
         "name": "Apex Pragmatika",
         "inLanguage": "en-IN"
       },
       {
         "@type": "Person",
-        "@id": "https://www.apexpragmatika.com/#surya-narayanan",
+        "@id": "https://www.www.www.apexpragmatika.com/#surya-narayanan",
         "name": "Surya Narayanan",
         "jobTitle": "Fractional CMO & Growth Transformation Advisor",
-        "worksFor": { "@id": "https://www.apexpragmatika.com/#organization" },
+        "worksFor": { "@id": "https://www.www.www.apexpragmatika.com/#organization" },
         "knowsAbout": [
           "Fractional CMO",
           "Build Operate Transfer (BOT)",
@@ -867,10 +858,10 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       },
       {
         "@type": "ProfessionalService",
-        "@id": "https://www.apexpragmatika.com/#organization",
+        "@id": "https://www.www.www.apexpragmatika.com/#organization",
         "name": "Apex Pragmatika",
-        "url": "https://www.apexpragmatika.com/",
-        "founder": { "@id": "https://www.apexpragmatika.com/#surya-narayanan" },
+        "url": "https://www.www.www.apexpragmatika.com/",
+        "founder": { "@id": "https://www.www.www.apexpragmatika.com/#surya-narayanan" },
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Bengaluru",
@@ -882,7 +873,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       },
       {
         "@type": "FAQPage",
-        "@id": "https://www.apexpragmatika.com/#faq",
+        "@id": "https://www.www.www.apexpragmatika.com/#faq",
         "mainEntity": [
           {
             "@type": "Question",
@@ -1974,7 +1965,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         <button type="button" id="themeToggleBtn" class="util-pill icon-only" aria-label="Switch to Light Mode" title="Toggle Light / Dark Theme">
           <span id="themeIcon" aria-hidden="true">☀</span>
         </button>
-        <a href="https://cal.com/surya-narayanan-vrchasv/30min?utm_source=www.apexpragmatika.com&amp;utm_medium=website&amp;utm_content=___header_nav" target="_blank" rel="noopener noreferrer" class="btn-cta-primary cto-link header-cta-desktop" data-cto="header_nav">
+        <a href="https://cal.com/surya-narayanan-vrchasv/30min?utm_source=www.www.www.apexpragmatika.com&amp;utm_medium=website&amp;utm_content=___header_nav" target="_blank" rel="noopener noreferrer" class="btn-cta-primary cto-link header-cta-desktop" data-cto="header_nav">
           Book a free call
         </a>
         <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Open page navigation menu">
@@ -2015,7 +2006,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
               <a id="substackPrimaryLink" href="https://apexpragmatika.substack.com" target="_blank" rel="noopener noreferrer" class="btn-cta-primary">
                 Subscribe on Substack ↗
               </a>
-              <a href="https://cal.com/surya-narayanan-vrchasv/30min?utm_source=www.apexpragmatika.com&amp;utm_medium=website&amp;utm_content=___insights_hero" target="_blank" rel="noopener noreferrer" class="btn-outline cto-link" data-cto="insights_hero">
+              <a href="https://cal.com/surya-narayanan-vrchasv/30min?utm_source=www.www.www.apexpragmatika.com&amp;utm_medium=website&amp;utm_content=___insights_hero" target="_blank" rel="noopener noreferrer" class="btn-outline cto-link" data-cto="insights_hero">
                 Book a free call
               </a>
             </div>
@@ -2308,7 +2299,52 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
               Booked by <strong>CHROs, L&amp;D Heads, University Deans, Incubator Program Managers, and Accelerator Curators</strong> to train their <strong>college students, startup founders, scaleup teams, and mid-market/enterprise leaders &amp; middle managers</strong>—calibrating strategic depth to the exact maturity of your room.
             </p>
             <div class="hero-cta-row">
-              <a href="https://cal.com/surya-narayanan-vrchasv/30min?utm_source=www.apexpragmatika.com&amp;utm_medium=website&amp;utm_content=___workshops_hero" target="_blank" rel="noopener noreferrer" class="btn-cta-primary cto-link" data-cto="workshops_hero">
+              <a href="https://cal.com/surya-narayanan-vrchasv/30min?utm_source=www.www.www.apexpragmatika.com&amp;utm_medium=website&amp;utm_content=___workshops_hero" target="_blank" rel="noopener noreferrer" class="btn-cta-primary cto-link" data-cto="workshops_hero">
+      <!-- About Surya Narayanan: Operator Pedigree & Trust Signals (Zero Numbers) -->
+      <section id="about" class="section-block" aria-labelledby="aboutHeading">
+        <div class="container">
+          <div class="hero-grid" style="align-items: start;">
+            <div>
+              <span class="eyebrow">About the Founder // Operator Pedigree</span>
+              <h2 id="aboutHeading">Why Trust Apex Pragmatika With Your Growth Engine?</h2>
+              <p class="hero-lead" data-jargon="Surya Narayanan is a Fractional CMO, Growth &amp; GTM Architect, and Startup Mentor with over two decades of cross-border leadership across India, Southeast Asia, and Africa. Grounded in evidence-based growth principles and strict capital discipline, his operating philosophy is straightforward: spend carefully, measure assiduously, execute fast, revise frequently, and build empowered internal teams." data-human="Surya Narayanan has spent more than twenty years running real marketing budgets, building teams from scratch, and growing businesses across India, Southeast Asia, and Africa—always protecting profit first and training in-house staff so they don't depend on outside consultants forever.">
+                <strong>Surya Narayanan</strong> is a Fractional CMO, Growth &amp; GTM Architect, and Startup Mentor with over two decades of cross-border leadership across India, Southeast Asia, and Africa. Grounded in evidence-based growth principles and strict capital discipline, his operating philosophy is straightforward: <strong>spend carefully, measure assiduously, execute fast, revise frequently, and build empowered internal teams</strong>.
+              </p>
+              <p class="hero-lead">
+                Before founding <strong>Apex Pragmatika</strong>, he served as <strong>Vice President – Marketing at Wonderla Holidays</strong>, <strong>Director – Marketing &amp; Growth at Accel-backed ANSR</strong> (building Talent500 and X10 from zero to one), and held regional and business-unit leadership roles across <strong>Hungama Digital (WPP)</strong>, <strong>Squad Digital</strong> (Kenya, Ghana &amp; Nigeria), <strong>AIMIA</strong> (Indonesia), <strong>Isobar (Dentsu)</strong>, <strong>Leo Burnett</strong>, and <strong>JWT</strong>. Today, he advises B2B AI and consumer ventures including <strong>Cheerio AI</strong> and <strong>Sunbeam Mercantile Ventures</strong>.
+              </p>
+              <div class="hero-cta-row">
+                <a href="https://cal.com/surya-narayanan-vrchasv/30min?utm_source=www.apexpragmatika.com&amp;utm_medium=website&amp;utm_content=_corporate-training-startup-workshops___about_section" target="_blank" rel="noopener noreferrer" class="btn-cta-primary cto-link" data-cto="about_section">
+                  Book a free call
+                </a>
+                <a href="https://www.linkedin.com/in/nsuryanarayanan/" target="_blank" rel="noopener noreferrer" class="btn-outline">
+                  Verify on LinkedIn ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="card-panel">
+              <span class="eyebrow">Leadership &amp; Institutional Credentials</span>
+              <h3 style="font-size: 1.15rem;">Practitioner-First Governance</h3>
+              <ul style="margin-top: 14px; padding-left: 18px; display: flex; flex-direction: column; gap: 11px; font-size: 0.9rem;">
+                <li>
+                  <strong>C-Suite &amp; Multi-Market P&amp;L Leadership:</strong> Led brand architecture, demand generation, quick-commerce/marketplace expansion, and greenfield team builds across India, Kenya, Nigeria, Ghana, and Indonesia.
+                </li>
+                <li>
+                  <strong>Cross-Sector Range:</strong> Hands-on operating depth spanning B2B SaaS &amp; Agentic AI, FMCG &amp; D2C consumer brands, Travel &amp; Hospitality, Enterprise Talent, BFSI, and QSR.
+                </li>
+                <li>
+                  <strong>Startup &amp; Academic Mentorship:</strong> Empaneled Mentor for <em>Goldman Sachs 10,000 Women</em> &amp; <em>Women Startup Program</em> at <strong>NSRCEL (IIM Bangalore)</strong>, Startup Mentor at <strong>IIM Visakhapatnam (FIELD)</strong>, and guest faculty across leading management institutions.
+                </li>
+                <li>
+                  <strong>Academic Foundation:</strong> PGDM (MBA) in Marketing from <strong>Goa Institute of Management</strong> and Bachelor’s in English Literature from <strong>Mahatma Gandhi University</strong>, fluent in English, Hindi, Tamil, and Malayalam.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
                 Book a free call
               </a>
               <button type="button" id="copyBioBtn" class="btn-outline">
@@ -2429,7 +2465,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
               <a id="substackPrimaryLink" href="https://substack.com/@sunnysurya" target="_blank" rel="noopener noreferrer" class="btn-cta-primary">
                 Subscribe on Substack ↗
               </a>
-              <a href="https://cal.com/surya-narayanan-vrchasv/30min?utm_source=www.apexpragmatika.com&amp;utm_medium=website&amp;utm_content=___insights_hero" target="_blank" rel="noopener noreferrer" class="btn-outline cto-link" data-cto="insights_hero">
+              <a href="https://cal.com/surya-narayanan-vrchasv/30min?utm_source=www.www.www.apexpragmatika.com&amp;utm_medium=website&amp;utm_content=___insights_hero" target="_blank" rel="noopener noreferrer" class="btn-outline cto-link" data-cto="insights_hero">
                 Book a free call
               </a>
             </div>
@@ -2507,12 +2543,12 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
               Whether you are an <strong>entrepreneur</strong> looking to build and transfer a self-sustaining growth engine—or a <strong>CHRO, dean, or incubator manager</strong> planning a workshop for your students, leaders, or founders—let’s start with a focused 30-minute conversation.
             </p>
             <div class="hero-cta-row">
-              <a href="https://cal.com/surya-narayanan-vrchasv/30min?utm_source=www.apexpragmatika.com&amp;utm_medium=website&amp;utm_content=___contact_page_primary" target="_blank" rel="noopener noreferrer" class="btn-cta-primary cto-link" data-cto="contact_page_primary">
+              <a href="https://cal.com/surya-narayanan-vrchasv/30min?utm_source=www.www.www.apexpragmatika.com&amp;utm_medium=website&amp;utm_content=___contact_page_primary" target="_blank" rel="noopener noreferrer" class="btn-cta-primary cto-link" data-cto="contact_page_primary">
                 Book a free call
               </a>
             </div>
             <div style="margin-top: 24px; font-family: var(--font-mono); font-size: 0.82rem; color: var(--text-muted);">
-              Direct Email: <a href="mailto:surya@apexpragmatika.com" class="text-gold" target="_blank" rel="noopener noreferrer">surya@www.apexpragmatika.com</a> · Bengaluru, India
+              Direct Email: <a href="mailto:surya@apexpragmatika.com" class="text-gold" target="_blank" rel="noopener noreferrer">surya@www.www.www.apexpragmatika.com</a> · Bengaluru, India
             </div>
           </div>
 
@@ -2552,7 +2588,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         <span class="eyebrow">GitHub Pages Clean-Folder Deployment Exporter</span>
         <h3 style="font-size: 1.05rem;">Export Standalone HTML Files for Each Clean SEO Folder Path</h3>
         <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 4px;">
-          Click any button below to download that route’s standalone <code>index.html</code> file (with its exact canonical URL &amp; page title) ready to place in its folder on <code>www.apexpragmatika.com</code>:
+          Click any button below to download that route’s standalone <code>index.html</code> file (with its exact canonical URL &amp; page title) ready to place in its folder on <code>www.www.www.apexpragmatika.com</code>:
         </p>
         <div class="export-btn-row">
           <button type="button" class="btn-outline export-route-btn" data-export="/">↓ /index.html</button>
@@ -2570,7 +2606,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           <button type="button" class="footer-link-btn" data-legal="privacy">Privacy Policy (DPDP 2023)</button>
           <button type="button" class="footer-link-btn" data-legal="terms">Terms &amp; Conditions</button>
           <button type="button" class="footer-link-btn" id="reopenConsentBtn">Cookie Preferences</button>
-          <a href="https://cal.com/surya-narayanan-vrchasv/30min?utm_source=www.apexpragmatika.com&amp;utm_medium=website&amp;utm_content=___footer_link" target="_blank" rel="noopener noreferrer" class="text-gold cto-link" data-cto="footer_link">
+          <a href="https://cal.com/surya-narayanan-vrchasv/30min?utm_source=www.www.www.apexpragmatika.com&amp;utm_medium=website&amp;utm_content=___footer_link" target="_blank" rel="noopener noreferrer" class="text-gold cto-link" data-cto="footer_link">
             Book a free call →
           </a>
         </div>
@@ -2597,7 +2633,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-strong); font-weight: 600;">
       BOT Growth &amp; Workshops
     </span>
-    <a href="https://cal.com/surya-narayanan-vrchasv/30min?utm_source=www.apexpragmatika.com&amp;utm_medium=website&amp;utm_content=___mobile_sticky" target="_blank" rel="noopener noreferrer" class="btn-cta-primary cto-link" data-cto="mobile_sticky" style="min-height: 40px; padding: 6px 14px;">
+    <a href="https://cal.com/surya-narayanan-vrchasv/30min?utm_source=www.www.www.apexpragmatika.com&amp;utm_medium=website&amp;utm_content=___mobile_sticky" target="_blank" rel="noopener noreferrer" class="btn-cta-primary cto-link" data-cto="mobile_sticky" style="min-height: 40px; padding: 6px 14px;">
       Book a free call
     </a>
   </div>
@@ -2671,7 +2707,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             Object.keys(utmStore).forEach(function (k) {
               if (utmStore[k]) url.searchParams.set(k, utmStore[k]);
             });
-            if (!utmStore.utm_source) url.searchParams.set('utm_source', 'www.apexpragmatika.com');
+            if (!utmStore.utm_source) url.searchParams.set('utm_source', 'www.www.www.apexpragmatika.com');
             if (!utmStore.utm_medium) url.searchParams.set('utm_medium', 'website');
             var loc = link.getAttribute('data-cto') || 'cta';
             var cleanRoute = (routePath || '/').replace(/\//g, '_') || 'home';
@@ -2758,9 +2794,9 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             '<h4>2. Explicit Opt-In Analytics (DPDP Compliant)</h4>' +
             '<p>Google Tag Manager and Google Analytics 4 remain strictly blocked by default until you click <strong>Accept Analytics</strong> on our consent banner. When enabled, anonymized usage events and campaign attribution parameters (UTMs) are collected solely to measure page performance and diagnostic booking conversions.</p>' +
             '<h4>3. Diagnostic Scheduling &amp; Inquiries</h4>' +
-            '<p>When you book a free 30-minute consultation via Cal.com or email <code>surya@www.apexpragmatika.com</code>, your name, email, and scheduling details are processed strictly to conduct and follow up on your requested session.</p>' +
+            '<p>When you book a free 30-minute consultation via Cal.com or email <code>surya@www.www.www.apexpragmatika.com</code>, your name, email, and scheduling details are processed strictly to conduct and follow up on your requested session.</p>' +
             '<h4>4. Your Rights as a Data Principal</h4>' +
-            '<p>You may withdraw analytics consent at any time via <strong>Cookie Preferences</strong> in the footer, or request access, correction, or erasure of your correspondence by writing to <code>surya@www.apexpragmatika.com</code>.</p>'
+            '<p>You may withdraw analytics consent at any time via <strong>Cookie Preferences</strong> in the footer, or request access, correction, or erasure of your correspondence by writing to <code>surya@www.www.www.apexpragmatika.com</code>.</p>'
         },
         terms: {
           eyebrow: 'GENERAL TERMS & CONDITIONS OF USE',
@@ -2768,7 +2804,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           html:
             '<p><strong>Jurisdiction:</strong> Governed by the laws of India, with exclusive jurisdiction vested in the competent courts of Bengaluru, Karnataka.</p>' +
             '<h4>1. Informational &amp; Diagnostic Nature of Free Tools</h4>' +
-            '<p>The interactive calculators, benchmarks, and frameworks on <code>www.apexpragmatika.com</code> are provided as decision-support utilities for entrepreneurs and operators. Outputs depend entirely on user-entered assumptions and do not constitute formal statutory audit, tax, or investment advice.</p>' +
+            '<p>The interactive calculators, benchmarks, and frameworks on <code>www.www.www.apexpragmatika.com</code> are provided as decision-support utilities for entrepreneurs and operators. Outputs depend entirely on user-entered assumptions and do not constitute formal statutory audit, tax, or investment advice.</p>' +
             '<h4>2. Advisory, BOT &amp; Workshop Engagements</h4>' +
             '<p>A 30-minute exploratory call is non-binding. Formal Fractional CMO (Build · Operate · Transfer) mandates, startup equity/retainer partnerships, and corporate/institutional workshops commence only upon execution of a mutually signed Statement of Work (SoW) or Engagement Letter.</p>' +
             '<h4>3. Intellectual Property</h4>' +
@@ -2873,7 +2909,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
       function syncSeoMeta(routePath) {
         var meta = routeMeta[routePath] || routeMeta['/'];
-        var fullUrl = 'https://www.apexpragmatika.com' + routePath;
+        var fullUrl = 'https://www.www.www.apexpragmatika.com' + routePath;
         document.title = meta.title;
         var descEl = document.getElementById('metaDescription');
         var canonEl = document.getElementById('metaCanonical');
@@ -2908,7 +2944,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         decorateCalLinks(activeRoute);
         pushDlEvent('virtual_page_view', {
           page_path: activeRoute,
-          page_location: 'https://www.apexpragmatika.com' + activeRoute
+          page_location: 'https://www.www.www.apexpragmatika.com' + activeRoute
         });
         window.scrollTo({ top: 0, behavior: 'smooth' });
         announce('Navigated to ' + activeRoute);
@@ -3472,7 +3508,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           var cOgTitle = cloneDoc.querySelector('#ogTitle');
           var cOgDesc = cloneDoc.querySelector('#ogDescription');
           var cOgUrl = cloneDoc.querySelector('#ogUrl');
-          var fullUrl = 'https://www.apexpragmatika.com' + targetRoute;
+          var fullUrl = 'https://www.www.www.apexpragmatika.com' + targetRoute;
 
           if (cTitle) cTitle.textContent = meta.title;
           if (cDesc) cDesc.setAttribute('content', meta.desc);
